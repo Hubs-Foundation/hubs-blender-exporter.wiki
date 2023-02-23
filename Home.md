@@ -3,7 +3,7 @@ The Hubs Blender add-on helps artists export [Blender](https://blender.org) scen
 
 ### For artists
 
-If you are an artist you might be interested in learning how to use the Blender add-onto create scenes and avatars for Hubs
+If you are an artist you might be interested in learning how to use the Blender add-on to create scenes and avatars for Hubs
 
 You can find video tutorials in [YouTube](https://www.youtube.com/c/MozillaHubs) and [Twitch](https://www.twitch.tv/mozillahubs/videos) and text tutorials in the [Hubs Creator Labs](https://hubs.mozilla.com/labs/).
 
