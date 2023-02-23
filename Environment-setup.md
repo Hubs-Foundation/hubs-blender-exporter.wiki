@@ -18,8 +18,8 @@ You can override the Blender user scripts directory when launching Blender from 
 
 `BLENDER_USER_SCRIPTS=full_path_to_/hubs-blender-exporter blender`
 
-- ### Symlinking you add-on to the Blender user scripts directory
-Alternatively you can create a symbolic link pointing to `full_path_to_/hubs-blender-exporter/addons/io_hubs_addon`. This way you will load the Hubs add-on along with any other add-ons that you already had in the Blender scripts directory.
+- ### Symlinking your add-on to the Blender user scripts directory
+Alternatively you can create a symbolic link pointing to `full_path_to_/hubs-blender-exporter/addons/io_hubs_addon`. This way you will load the Hubs add-on along with any other add-ons that you already have in the Blender scripts directory.
 
 **MacOS and Linux**
 
