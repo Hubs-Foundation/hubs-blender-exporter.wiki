@@ -102,19 +102,19 @@ If you export, you should see the serialized color property in the json file:
 ```
 </br>
 
-> **Properties and export**
+**Properties and export**
 
-> The GLTF exporter handles the Blender properties serialization but the Hubs add-on applies some transforms to certain types to conform to the expected Hubs client input, specifically in the case of arrays. These are the transforms:
->
->* Arrays with `subtype` equal to `COLOR_GAMMA` or `COLOR` will be exported as a gamma corrected hex string.
->
->* Arrays that don't specify `unit` and `subtype` will be exported as an array.
-> 
->* Any other array will be exported as a `{ x, y, z, w }` object depending on the array length.
+The GLTF exporter handles the Blender properties serialization but the Hubs add-on applies some transforms to certain types to conform to the expected Hubs client input, specifically in the case of arrays. These are the transforms:
 
-> **Properties visibility**
+* Arrays with `subtype` equal to `COLOR_GAMMA` or `COLOR` will be exported as a gamma corrected hex string.
 
-> The Hubs add-on won't display in the component panel any property that includes a `HIDDEN` option so if you have an internal property that you don't want exposed, simply add that option to the property's options. If you don't need that property to be persisted in the `.blend` file when saving, you can also add the `SKIP_SAVE` option.
+* Arrays that don't specify `unit` and `subtype` will be exported as an array.
+ 
+* Any other array will be exported as a `{ x, y, z, w }` object depending on the array length.
+
+**Properties visibility**
+
+The Hubs add-on won't display in the component panel any property that includes a `HIDDEN` option so if you have an internal property that you don't want exposed, simply add that option to the property's options. If you don't need that property to be persisted in the `.blend` file when saving, you can also add the `SKIP_SAVE` option.
 
 ## Adding logic to the component
 
