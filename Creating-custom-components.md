@@ -234,6 +234,8 @@ def update_gizmo(cls, ob, bone, target, gizmo):
         # Apply the custom rotation
         rot_offset = Matrix.Rotation(radians(90), 4, 'X').to_4x4()
         rot = rot @ rot_offset
+        # Shrink the gizmo to a 1x1m square (Blender defaults to 2x2m)
+        scale = scale / 2
         # Convert the scale to a matrix
         scale = Matrix.Diagonal(scale).to_4x4()
         # Assemble the new matrix
@@ -244,6 +246,8 @@ def update_gizmo(cls, ob, bone, target, gizmo):
         # Apply the custom rotation
         offset = Quaternion((1.0, 0.0, 0.0), radians(90.0))
         new_rot = rot @ offset
+        # Shrink the gizmo to a 1x1m square (Blender defaults to 2x2m)
+        scale = scale / 2
         # Assemble the new matrix
         mat_out = Matrix.Translation(
             loc) @ new_rot.normalized().to_matrix().to_4x4() @ Matrix.Diagonal(scale).to_4x4()
