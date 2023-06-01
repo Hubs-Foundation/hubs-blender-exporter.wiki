@@ -216,7 +216,7 @@ This is almost the same as before, but you will need to update the `hubs_gizmo_s
 
 If you open Blender and attach the mirror component to an object and you move the object around, you will see that the gizmo is updated and it follows the object transformation. That's because the default behavior for the `update_gizmo` method is to copy the object transforms.  However, this isn't the same case for bones.
 
-You will also probably notice that the gizmo plane is facing +Z but in Hubs the objects use the -Y axis as the forward facing axis. We can make the gizmo  face the right direction, and apply properly to bones, by overriding the `update_gizmo` method.
+You will also probably notice that the gizmo plane is facing +Z but in Hubs the objects use the -Y axis as the forward facing axis.  You also may notice that the gizmo plane is bigger than the standard 1x1m that Hubs uses. We can make the gizmo the correct size, face the right direction, and apply properly to bones, by overriding the `update_gizmo` method.
 
 ```python
 from mathutils import Matrix, Quaternion
@@ -256,7 +256,7 @@ def update_gizmo(cls, ob, bone, target, gizmo):
     gizmo.hide = not ob.visible_get()
 ```
 
-For objects we just need to copy all the object transforms and rotate the gizmo 90 degrees on the X axis so it faces +Y. But for bones it's a little more complicated, you have to account for both the object location and the bone location, plus you need to account for bones having their Y and Z axes swapped, and then you need to apply any custom transformations.  Now the gizmo should look fine on everything.  Note: If you just need support for bones and aren't modifying the orientation you can simply do this:
+For objects we just need to copy all the object transforms, rotate the gizmo 90 degrees on the X axis so it faces +Y, and scale it down by half. But for bones it's a little more complicated, you have to account for both the object location and the bone location, plus you need to account for bones having their Y and Z axes swapped, then you need to apply any custom transformations, and account for the scale.  Now the gizmo should look fine on everything.  Note: If you just need support for bones and aren't modifying the orientation or the scale you can simply do this:
 
 ```python
 @classmethod
