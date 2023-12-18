@@ -29,5 +29,22 @@ The first panel in the scene debugger indicate the status of the debugging sessi
 <img width="393" alt="Screenshot 2023-12-18 at 14 04 14" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/cd018571-45fa-4387-8332-ac2e6527b9d9">
 <img width="389" alt="Screenshot 2023-12-18 at 14 03 54" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/e392dae5-ba6f-4c06-aae2-b80d4dcf8c2e">
 
+# Adding instances
+The first thing that you need to run a debugger session is to add a Hubs instance. By default the Demo Hubs instance is added but you might want to add/remove your own set of personal Hubs instances using the add/remove buttons. The instance URL has to point to the landing page of your instance and it can be:
+- **Local instance**: This is usually Hubs client instance running in localhost or a full Hubs stack run using [Hubs Compose](https://github.com/mozilla/hubs-compose/). It's usually reached at [https://hubs.local:8080](https://hubs.local:8080)
+- **Subscription service instance**: An instance created using the [Hubs Managed Service](https://hubs.mozilla.com/#subscribe).
+- **Demo instance**: The public Hubs demo instance.
+- **Other**: Any other instance type or a compatible instance type using the same code base.
+<img width="399" alt="Screenshot 2023-12-18 at 14 18 34" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/a1f61396-3336-41d4-8185-438a8d7d9465">
 
+# Adding rooms
+You can add save rooms URLs using the rooms panel. Clicking on the add button will add a new URL to the list that you can edit to add your room URL. When in a room the add button will add the currently opened room URL to the list.
 
+<img width="394" alt="Screenshot 2023-12-18 at 14 22 06" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/81d4ccf3-c117-47d6-a38e-fb42162cc0b7">
+
+# Opening a Hubs room
+To start debugging you need to has a Hubs room opened. You can open a room in two different ways:
+- **Create**: This will create a new room in the selected instance from the instances list.
+- **Open**. This will open the currently selected room from the rooms list.
+
+If a browser session does not currently exist, this will open a new browser windows and load the room URL. If the browser session already exists it will load the room URL in the currently opened session.
