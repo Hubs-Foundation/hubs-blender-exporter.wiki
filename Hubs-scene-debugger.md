@@ -24,5 +24,10 @@ The first panel in the scene debugger indicate the status of the debugging sessi
 - **Entering the room**: The session has been opened but the user is not yet in the room. You won't be able to update the scene in this state.
 - **Waiting for signin**: You are int he room but you are not yet signed in the Hubs session. This will limit the debugging types and you'll only be able to spawn objects but not to update the room scene.
 - **In room**: You are in the room and the user is signed in. In this state you will be able to update the room scene or spawn objects in the scene.
+<img width="389" alt="Screenshot 2023-12-18 at 14 03 15" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/6c1e2c89-5394-44f1-8de1-e365a4a04e99">
+<img width="397" alt="Screenshot 2023-12-18 at 14 12 43" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/d4c1e8ab-82f3-44d9-8a9f-5df415e95f55">
+<img width="393" alt="Screenshot 2023-12-18 at 14 04 14" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/cd018571-45fa-4387-8332-ac2e6527b9d9">
+<img width="389" alt="Screenshot 2023-12-18 at 14 03 54" src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/e392dae5-ba6f-4c06-aae2-b80d4dcf8c2e">
+
 
 
