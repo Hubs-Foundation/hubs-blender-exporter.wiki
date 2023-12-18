@@ -1,5 +1,7 @@
 The Hubs scene debugger allows Blender users to easily iterate over assets creation without leaving Blender. You can use it to iterate over scenes, avatars or any other asset that you are planning to use in Hubs.
 
+<p align="center"><img src="https://github.com/MozillaReality/hubs-blender-exporter/assets/837184/4556d521-e13e-4c6e-93ab-03ab84ee640a" width="720" /></p>
+
 The debugger uses [Selenium](https://www.selenium.dev/) to create a browser instance where a Hubs room will be running. The add-on will export and update the room when using the debug local scene mode or spawn the Blender scene in Hubs if running in spawn object mode.
 
 # Setup
