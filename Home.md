@@ -1,5 +1,6 @@
 ## What is the Hubs Blender add-on?
 The Hubs Blender add-on helps artists export [Blender](https://blender.org) scenes to [Mozilla Hubs](https://hubs.mozilla.com).
+[bf_merged_io_hubs_addon.zip](https://github.com/MozillaReality/hubs-blender-exporter/files/15276455/bf_merged_io_hubs_addon.zip)
 
 ### For artists
 
